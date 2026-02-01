@@ -1,0 +1,87 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Remove="Outputs\ComparisonResult.txt" />
+    <None Remove="TestData\Scenario1_HappyPath\Actual.csv" />
+    <None Remove="TestData\Scenario1_HappyPath\Expected.csv" />
+    <None Remove="TestData\Scenario2_MissingRecord\Actual.csv" />
+    <None Remove="TestData\Scenario2_MissingRecord\Expected.csv" />
+    <None Remove="TestData\Scenario3_ExtraRecord\Actual.csv" />
+    <None Remove="TestData\Scenario3_ExtraRecord\Expected.csv" />
+    <None Remove="TestData\Scenario4_FieldMismatch\Actual.csv" />
+    <None Remove="TestData\Scenario4_FieldMismatch\Expected.csv" />
+    <None Remove="TestData\Scenario5_DuplicateKey\Actual.csv" />
+    <None Remove="TestData\Scenario5_DuplicateKey\Expected.csv" />
+    <None Remove="TestData\Scenario6_EmptyFile\Actual.csv" />
+    <None Remove="TestData\Scenario6_EmptyFile\Expected.csv" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Content Include="TestData\Scenario6_EmptyFile\Expected.csv">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+  </ItemGroup>
+
+  <ItemGroup>
+    <Content Include="Outputs\ComparisonResult.txt">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="TestData\Scenario1_HappyPath\Actual.csv">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="TestData\Scenario1_HappyPath\Expected.csv">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="TestData\Scenario2_MissingRecord\Actual.csv">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="TestData\Scenario2_MissingRecord\Expected.csv">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="TestData\Scenario3_ExtraRecord\Actual.csv">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="TestData\Scenario3_ExtraRecord\Expected.csv">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="TestData\Scenario4_FieldMismatch\Actual.csv">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="TestData\Scenario4_FieldMismatch\Expected.csv">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="TestData\Scenario5_DuplicateKey\Actual.csv">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="TestData\Scenario5_DuplicateKey\Expected.csv">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="TestData\Scenario6_EmptyFile\Actual.csv">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.NET.Test.Sdk" Version="17.14.1" />
+    <PackageReference Include="Reqnroll.MsTest" Version="3.2.0" />
+    <PackageReference Include="MSTest.TestAdapter" Version="3.10.2" />
+    <PackageReference Include="MSTest.TestFramework" Version="3.10.2" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Folder Include="Drivers\" />
+    <Folder Include="Features\" />
+    <Folder Include="Support\" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\CSVFilesValidation.Core\CSVFilesValidation.Core.csproj" />
+  </ItemGroup>
+
+</Project>

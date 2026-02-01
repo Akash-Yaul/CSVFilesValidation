@@ -1,0 +1,1 @@
+﻿Failed Fieldname: AMOUNT | Expected Input Value: "533.5761748850723" | Actual Value: "533.9761748850723" | for record having key: 001625|
